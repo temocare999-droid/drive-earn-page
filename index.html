@@ -14,7 +14,8 @@
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Drive & Earn — Start Your Rideshare Journey</title>
+<title>Bike Delivery Jobs Guide — Deliver By Bike Or Scooter | drive/earn</title>
+<meta name="description" content="See which vehicles qualify for bike and scooter delivery, estimate your pay, then apply. Independent guide.">
 <style>
   :root{
     --ink:#0d1210;
@@ -602,6 +603,16 @@
   }
   .foot-row a{color:var(--steel);}
 
+  .bike-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .bike h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1.08;}
+  .bike-lede{margin-top:18px;font-size:18px;opacity:.82;max-width:480px;}
+  .bike-list{list-style:none;margin:22px 0 28px;display:grid;gap:10px;}
+  .bike-list li{padding-left:26px;position:relative;opacity:.9;}
+  .bike-list li::before{content:"✓";position:absolute;left:0;color:var(--lime);font-weight:700;}
+  .bike-note{margin-top:16px;font-size:13px;opacity:.6;max-width:460px;}
+  .bike-art img{width:100%;max-height:560px;object-fit:cover;object-position:center 55%;display:block;border:1px solid var(--line);border-radius:20px;}
+  @media (max-width:600px){nav{padding-left:16px;padding-right:16px;}nav>div:last-child{gap:12px !important;}nav>div:last-child a:not(.navlink){display:none;}.navlink{padding:8px 14px;white-space:nowrap;}}
+  @media (max-width:860px){.bike-grid{grid-template-columns:1fr;gap:32px;}}
   @media (max-width:860px){
     .steps{grid-template-columns:1fr;}
     .why-grid{grid-template-columns:1fr;}
@@ -621,7 +632,7 @@
 <nav>
   <div class="brand">drive<span>/</span>earn</div>
   <div style="display:flex;gap:22px;align-items:center;">
-    <a href="#calculator" style="color:var(--steel);text-decoration:none;font-size:13px;">Earnings estimate</a>
+    <a href="#calculator" style="color:var(--steel);text-decoration:none;font-size:13px;">Pay estimate</a>
     <a href="#requirements" style="color:var(--steel);text-decoration:none;font-size:13px;">Requirements</a>
     <a href="#faq" style="color:var(--steel);text-decoration:none;font-size:13px;">FAQ</a>
     <a class="navlink js-referral" href="https://www.uber.com/signup/drive/deliver/?invite_code=gq8zx1u" target="_blank" rel="noopener">Get my bonus</a>
@@ -630,7 +641,7 @@
 
 <div class="disclosure" style="text-align:center;">
   <div class="wrap">
-    <span style="color:var(--paper);">Ready to see what your car could earn?</span>
+    <span style="color:var(--paper);">No car needed to start. Ready to deliver by bike?</span>
     <a class="js-referral" href="https://www.uber.com/signup/drive/deliver/?invite_code=gq8zx1u" target="_blank" rel="noopener" style="color:var(--lime-dim);font-weight:600;margin-left:6px;">Apply now and get your bonus →</a>
   </div>
 </div>
@@ -638,44 +649,41 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow reveal">Independent driver referral · United States</div>
-      <h1 class="reveal">Turn open roads into <em>open income.</em></h1>
-      <p class="lede reveal">Apply to drive with the rideshare app you already know — using our referral link. Set your own hours, keep what you earn, and get paid weekly — no office, no boss, no schedule but your own.</p>
+      <div class="eyebrow reveal">Independent bike delivery guide · United States</div>
+      <h1 class="reveal">Deliver by bike or scooter. <em>Earn on two wheels.</em></h1>
+      <p class="lede reveal">See which vehicles qualify, estimate your pay, then apply. Flexible bike delivery work: choose your own hours, no car needed to start. Independent guide — rules and availability vary by city.</p>
       <div class="hero-actions reveal">
-        <a class="btn-primary js-referral" href="https://www.uber.com/signup/drive/deliver/?invite_code=gq8zx1u" target="_blank" rel="noopener">
-          Get my signup bonus
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
+        <a class="btn-primary js-referral" href="https://www.uber.com/signup/drive/deliver/?invite_code=gq8zx1u" target="_blank" rel="noopener">Get started<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <span class="fineprint">Takes about 15 minutes · No cost to apply</span>
       </div>
     </div>
-    <div class="hero-visual reveal">
-      <span class="hero-tag">Earn on your terms</span>
-      <img src="hero-car.jpg" alt="Car on a city street at sunset">
+    <div class="hero-visual reveal" style="aspect-ratio:4/5;max-height:600px;">
+      <span class="hero-tag">Earn on two wheels</span>
+      <img src="bike.jpg" alt="Food delivery cyclist with an insulated backpack crossing a city street at night" style="object-position:center 55%;">
     </div>
   </div>
 </header>
 
 <section class="perks">
   <div class="wrap perks-row">
-    <div class="perk"><span class="num">01</span><span class="label"><b>Flexible schedule</b>Drive mornings, nights, or weekends only.</span></div>
-    <div class="perk"><span class="num">02</span><span class="label"><b>Weekly payouts</b>Cash out on your terms.</span></div>
-    <div class="perk"><span class="num">03</span><span class="label"><b>You're in control</b>No manager, no shift plan.</span></div>
-    <div class="perk"><span class="num">04</span><span class="label"><b>Sign-up bonus</b>Extra earnings for new drivers.</span></div>
+    <div class="perk"><span class="num">01</span><span class="label"><b>Bike, e-bike or scooter</b>Check which vehicles qualify in your city.</span></div>
+    <div class="perk"><span class="num">02</span><span class="label"><b>No car needed</b>Start with the vehicle you already have.</span></div>
+    <div class="perk"><span class="num">03</span><span class="label"><b>Flexible schedule</b>Deliver food by bike when it suits you.</span></div>
+    <div class="perk"><span class="num">04</span><span class="label"><b>Weekly payouts</b>Cash out on your terms.</span></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <h2>From application to your first ride, in three steps.</h2>
-      <p>Apply to drive with the app you already know. This link takes you straight to the official driver sign-up page — you'll finish your application there.</p>
+      <h2>From sign-up to your first delivery, in three steps.</h2>
+      <p>Want to become a bike courier? This link takes you straight to the official sign-up page, where you choose your delivery vehicle and finish your application.</p>
     </div>
     <div class="steps">
       <div class="step">
         <div class="tag">Step one</div>
         <h3>Apply online</h3>
-        <p>Tap the button above and complete the driver application with your basic details and vehicle info.</p>
+        <p>Tap the button and complete the application with your basic details. Choose bike, e-bike or scooter if it is offered in your city.</p>
       </div>
       <div class="step">
         <div class="tag">Step two</div>
@@ -684,52 +692,8 @@
       </div>
       <div class="step">
         <div class="tag">Step three</div>
-        <h3>Start driving</h3>
-        <p>Go online whenever suits you and start accepting trips. Bonus terms apply after your first rides.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="why">
-  <div class="wrap section" style="padding-top:100px;padding-bottom:100px;">
-    <div class="why-grid">
-      <div class="why-visual">
-        <img src="driver.jpg" alt="Driver using a navigation app while driving">
-        <div class="verified-badge" aria-label="Verified">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="12" cy="12" r="11" fill="black"/>
-            <path d="M7 12.5L10.2 15.5L17 8.5" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <div class="odometer">
-          <div><b>100%</b>your schedule</div>
-          <div><b>0</b>office days</div>
-          <div><b>7</b>day payouts</div>
-        </div>
-      </div>
-      <div class="why-list">
-        <div class="why-item">
-          <span class="mark"></span>
-          <div>
-            <h4>No experience required</h4>
-            <p>If you have a qualifying vehicle, a valid license, and pass the background check, you can start.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="mark"></span>
-          <div>
-            <h4>Work as little or as much as you want</h4>
-            <p>There's no minimum hours requirement — log on when it works for you and off when it doesn't.</p>
-          </div>
-        </div>
-        <div class="why-item">
-          <span class="mark"></span>
-          <div>
-            <h4>Track your earnings in real time</h4>
-            <p>See what you're making trip by trip, and cash out weekly straight to your bank account.</p>
-          </div>
-        </div>
+        <h3>Start delivering</h3>
+        <p>Go online whenever it suits you and start accepting deliveries. Any bonus terms apply after your first deliveries.</p>
       </div>
     </div>
   </div>
@@ -738,31 +702,27 @@
 <section class="section" id="calculator">
   <div class="wrap">
     <div class="section-head">
-      <h2>Estimate what a driving week could look like.</h2>
-      <p>Move the sliders to see a rough gross and take-home picture. These are estimates you can sanity-check — not a guarantee of pay.</p>
+      <h2>Estimate what a delivery week could look like.</h2>
+      <p>Move the sliders for a rough picture of weekly bike delivery earnings. These are estimates to sanity-check, not a guarantee of pay.</p>
     </div>
     <div class="calc-wrap">
       <div>
         <div class="calc-field">
-          <label>Hours you'd drive per week <b id="vHours">20 hrs</b></label>
-          <input type="range" id="hours" min="5" max="60" value="20" step="1">
+          <label>Hours you'd deliver per week <b id="vHours">15 hrs</b></label>
+          <input type="range" id="hours" min="5" max="50" value="15" step="1">
         </div>
         <div class="calc-field">
           <label>Market type <b id="vMkt">Mid-size city</b></label>
           <select id="market">
-            <option value="19">Small city / suburban</option>
-            <option value="24" selected>Mid-size city</option>
-            <option value="31">Large metro</option>
-            <option value="36">Major metro (NYC, SF, LA)</option>
+            <option value="14">Small city / suburban</option>
+            <option value="17" selected>Mid-size city</option>
+            <option value="21">Large metro</option>
+            <option value="24">Major metro (NYC, SF, LA)</option>
           </select>
         </div>
         <div class="calc-field">
-          <label>Your car's MPG <b id="vMpg">28 mpg</b></label>
-          <input type="range" id="mpg" min="12" max="55" value="28" step="1">
-        </div>
-        <div class="calc-field">
-          <label>Local gas price per gallon <b id="vGas">$3.50</b></label>
-          <input type="range" id="gas" min="250" max="600" value="350" step="5">
+          <label>Gear &amp; upkeep per hour <b id="vGear">$1.50</b></label>
+          <input type="range" id="mpg" min="0" max="500" value="150" step="10">
         </div>
       </div>
       <div>
@@ -771,12 +731,11 @@
           <div class="big" id="net">$0</div>
         </div>
         <div class="calc-rows">
-          <div><span>Gross fares &amp; tips</span><span id="gross">$0</span></div>
-          <div><span>Fuel cost</span><span id="fuel">–$0</span></div>
-          <div><span>Wear, maintenance &amp; depreciation</span><span id="wear">–$0</span></div>
+          <div><span>Gross pay &amp; tips</span><span id="gross">$0</span></div>
+          <div><span>Bike, helmet, bag &amp; maintenance</span><span id="fuel">–$0</span></div>
           <div><span>Set aside for taxes (~15%)</span><span id="tax">–$0</span></div>
         </div>
-        <p class="calc-note">Assumes roughly 20 driving miles per paid hour and an IRS-style vehicle cost of about $0.21/mile beyond fuel. Real earnings vary a lot by city, time of day, surge, tips, and how full your hours are. Treat this as a starting point for your own math, then verify actual rates in your market during sign-up.</p>
+        <p class="calc-note">Illustrative figures only. Real earnings vary a lot by city, time of day, tips and demand. You are an independent contractor and responsible for your own taxes.</p>
       </div>
     </div>
   </div>
@@ -785,134 +744,57 @@
 <section class="section" id="requirements" style="border-top:1px solid var(--line);">
   <div class="wrap">
     <div class="section-head">
-      <h2>Check whether you'd actually qualify.</h2>
-      <p>Most applications fail on one of these four things. Worth reading before you spend 15 minutes applying.</p>
+      <h2>Check bike delivery rules before you apply.</h2>
+      <p>Vehicle rules differ by city, so read these before spending 15 minutes on an application.</p>
     </div>
     <div class="req-grid">
-      <div class="req-card">
-        <h3>You, the driver</h3>
-        <ul>
-          <li>Meet the minimum driving age for your city — usually 21 for rides, sometimes 18–19 for delivery only</li>
-          <li>At least one year of licensed driving history (three years if you're under 23 in many markets)</li>
-          <li>A valid U.S. driver's license in your name</li>
-          <li>Legal authorization to work in the United States</li>
-          <li>A smartphone that can run the driver app</li>
-        </ul>
-      </div>
-      <div class="req-card">
-        <h3>Your vehicle</h3>
-        <ul>
-          <li>Four doors and room for at least four passengers for rideshare</li>
-          <li>Model year limits vary by city — often within the last 10–15 years</li>
-          <li>No commercial branding, no salvage or rebuilt title</li>
-          <li>Passes a local vehicle inspection</li>
-          <li>Delivery-only is far more flexible — in many cities a bike, scooter, or older car works</li>
-        </ul>
-      </div>
-      <div class="req-card">
-        <h3>Paperwork</h3>
-        <ul>
-          <li>Proof of personal auto insurance with you listed on the policy</li>
-          <li>Vehicle registration in your name or a documented relationship to the owner</li>
-          <li>Background and driving-record check — recent DUIs, reckless driving, or violent offenses are typically disqualifying</li>
-          <li>Some cities require a local permit, business license, or extra inspection</li>
-        </ul>
-      </div>
-      <div class="req-card">
-        <h3>Money and tax setup</h3>
-        <ul>
-          <li>A bank account for weekly deposits</li>
-          <li>You're an independent contractor, not an employee — no withholding, no benefits</li>
-          <li>Expect a 1099 form and quarterly estimated taxes if you earn meaningfully</li>
-          <li>Track your miles from day one — the standard mileage deduction is usually the single biggest write-off</li>
-        </ul>
-      </div>
+      <div class="req-card"><h3>You</h3><ul>
+        <li>Meet the minimum age for your city (often 18 for delivery)</li>
+        <li>Legal authorization to work in the United States</li>
+        <li>A smartphone that can run the delivery app</li>
+        <li>Able to pass a background check</li></ul></div>
+      <div class="req-card"><h3>Your vehicle</h3><ul>
+        <li>Bike, e-bike or scooter, depending on what your city allows</li>
+        <li>In good working order, with lights and brakes</li>
+        <li>No car, license plate or insurance needed for a regular bike in many cities</li>
+        <li>An insulated delivery bag keeps food hot</li></ul></div>
+      <div class="req-card"><h3>Safety gear</h3><ul>
+        <li>A helmet is strongly recommended and required in some places</li>
+        <li>Front and rear lights for night deliveries</li>
+        <li>A phone mount and a basic repair kit</li>
+        <li>Rain gear if you plan to work in bad weather</li></ul></div>
+      <div class="req-card"><h3>Money and tax setup</h3><ul>
+        <li>A bank account for weekly deposits</li>
+        <li>You are an independent contractor, with no withholding and no benefits</li>
+        <li>Expect a 1099 form and quarterly estimated taxes if you earn meaningfully</li>
+        <li>Keep records of gear and upkeep costs from day one</li></ul></div>
     </div>
-  </div>
-</section>
-
-<section class="section" style="border-top:1px solid var(--line);">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Full-time, part-time, or delivery only?</h2>
-      <p>The same platform behaves very differently depending on how you use it. Here's an honest side-by-side.</p>
-    </div>
-    <div class="cmp-scroll"><table class="cmp">
-      <thead>
-        <tr>
-          <th>&nbsp;</th>
-          <th>Part-time rides</th>
-          <th>Full-time rides</th>
-          <th>Delivery only</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Typical hours</td>
-          <td>8–20 per week, mostly evenings and weekends</td>
-          <td>35–50 per week across peak windows</td>
-          <td>Whatever fits — often 1–3 hour bursts</td>
-        </tr>
-        <tr>
-          <td>Vehicle wear</td>
-          <td>Moderate — noticeable after a year</td>
-          <td>High — plan for real maintenance costs</td>
-          <td>Lower, shorter trips</td>
-        </tr>
-        <tr>
-          <td>Entry barrier</td>
-          <td>Vehicle must pass inspection</td>
-          <td>Same, plus you'll want a reliable, efficient car</td>
-          <td>Lowest — looser vehicle rules in most cities</td>
-        </tr>
-        <tr>
-          <td>Earnings ceiling</td>
-          <td>Supplemental income</td>
-          <td>Can replace a full-time wage in strong markets</td>
-          <td>Usually lower per hour than rides</td>
-        </tr>
-        <tr>
-          <td>Best for</td>
-          <td>Testing it out alongside a job</td>
-          <td>People who want schedule control over stability</td>
-          <td>No passengers, older car, or bike/scooter cities</td>
-        </tr>
-        <tr>
-          <td>Main risk</td>
-          <td>Underestimating fuel and wear</td>
-          <td>No benefits, no guaranteed income, tax surprises</td>
-          <td>Slow periods and unpaid waiting time</td>
-        </tr>
-      </tbody>
-    </table></div>
   </div>
 </section>
 
 <section class="section" id="faq" style="border-top:1px solid var(--line);">
   <div class="wrap">
     <div class="section-head">
-      <h2>Questions worth answering before you apply.</h2>
+      <h2>Bike delivery questions, answered.</h2>
       <p>Straight answers, including the parts that aren't flattering.</p>
     </div>
     <div class="faq-list">
-      <details><summary>How long does approval actually take?</summary><p>The application itself takes roughly 15 minutes. The wait is the background check, which typically runs three to seven business days but can stretch to two weeks in busy markets or if your record needs manual review. Vehicle inspection is scheduled separately and is often the real bottleneck — book it as soon as you're able to.</p></details>
-      <details><summary>Is the sign-up bonus guaranteed?</summary><p>No. Bonus offers change constantly, vary by city, and almost always require completing a set number of trips inside a time window — for example a certain number of rides in your first 30 days. Some markets have no bonus at all at a given moment. The exact offer available to you is shown inside the app during sign-up, and that number is the only one that counts. Treat any figure quoted elsewhere, including on this page, as illustrative.</p></details>
-      <details><summary>What does it really cost me to drive?</summary><p>Fuel is the obvious one, but it's rarely the biggest. Depreciation, tires, brakes, oil changes, and eventual major repairs add up to roughly $0.15–$0.25 per mile for most cars. On top of that you're responsible for your own taxes. A useful habit: subtract fuel, set aside 15–20% for taxes, and only then look at what's left as your actual hourly rate.</p></details>
-      <details><summary>Do I need commercial insurance?</summary><p>You need your own personal policy to apply. While you're actively on a trip, the platform provides its own coverage layer, but there are gaps — particularly during the period when you're online and waiting for a request. Many personal policies exclude rideshare use entirely, which can leave you exposed. Call your insurer before you start and ask specifically about rideshare or delivery endorsements.</p></details>
-      <details><summary>Can I do this with a leased or borrowed car?</summary><p>Leases often contain mileage caps and clauses restricting commercial use — read yours before you rack up miles. For a borrowed car, you generally need to be listed on the insurance policy and be able to document your relationship to the registered owner. Rental options exist through partner programs, but weekly rental costs eat a large share of earnings, so run the numbers carefully first.</p></details>
-      <details><summary>What disqualifies someone?</summary><p>The common ones are a DUI within the last seven years, reckless driving, driving with a suspended license, multiple recent moving violations, or any violent or sexual offense. Standards are stricter for rides than for delivery. Minor issues from many years ago are often fine. If you're unsure, applying is free and the check will tell you.</p></details>
-      <details><summary>How and when do I get paid?</summary><p>Standard payouts run weekly to your linked bank account. Most platforms also offer instant cash-out for a small per-transfer fee. Tips are yours in full. Remember that nothing is withheld for taxes — if you don't set money aside yourself, you'll owe it in a lump at filing time.</p></details>
-      <details><summary>Is this a job with benefits?</summary><p>No. You're an independent contractor. There's no health insurance, no paid time off, no unemployment coverage, no guaranteed minimum, and no manager to escalate to. The trade you're making is stability for schedule control. That trade works well for some people and badly for others, and it's worth being honest with yourself about which you are before you build a budget around it.</p></details>
-      <details><summary>Which is better to start with — rides or delivery?</summary><p>Delivery generally has lower barriers: looser vehicle rules, a faster path to approval, and no passengers in your car. Rides typically pay more per hour in most markets but demand a newer vehicle and a cleaner record. Plenty of drivers do both and switch based on time of day. If you're testing the waters, delivery is the cheaper experiment.</p></details>
-      <details><summary>Do you work for the platform?</summary><p>No. This site is independent and not affiliated with, endorsed by, or operated by any rideshare or delivery company. We don't process applications, make hiring decisions, or have visibility into your application status. If you apply through our referral link, we may receive a referral bonus — it costs you nothing and doesn't change your terms. For anything about your specific account, contact the platform's support directly.</p></details>
+      <details><summary>Is bike delivery available in my city?</summary><p>Not everywhere. Bike and scooter delivery depends on the city, so check which vehicles are offered for your location during sign-up.</p></details>
+      <details><summary>Can I become a bike courier without a car?</summary><p>In many cities, yes. You do not need a car to start delivering food by bike. You still need to meet the age, work-authorization and background-check requirements.</p></details>
+      <details><summary>Can I use an e-bike or scooter?</summary><p>Often, but it varies. E-bike delivery and scooter delivery rules depend on local laws and the platform's vehicle list, so confirm during sign-up.</p></details>
+      <details><summary>Are these bike delivery jobs?</summary><p>Not in the employee sense. You work as an independent contractor: you choose your hours, but there are no benefits, no paid time off and no guaranteed minimum.</p></details>
+      <details><summary>How much does a bike delivery driver earn?</summary><p>It depends on your city, the hours you work, demand and tips. Use the estimate above as a rough guide, not a promise.</p></details>
+      <details><summary>How and when do I get paid?</summary><p>Payouts typically run weekly to your bank account, and instant cash-out is often available for a small fee. Tips are yours. Nothing is withheld for taxes.</p></details>
+      <details><summary>Is a sign-up bonus guaranteed?</summary><p>No. Offers change, vary by city and usually require a set number of deliveries in a time window. The platform sets and confirms all terms.</p></details>
+      <details><summary>Do you work for the platform?</summary><p>No. This site is an independent guide and is not affiliated with or operated by any delivery company. We do not process applications or make hiring decisions.</p></details>
     </div>
   </div>
 </section>
 
 <section class="cta-section" id="join">
   <div class="wrap">
-    <h2>Your car. Your hours. Your income.</h2>
-    <p>Use our referral link to start your application today and unlock your new-driver sign-up bonus.</p>
+    <h2>Two wheels. Your hours. Your income.</h2>
+    <p>Use our referral link to start your application today. Any sign-up offer is set by the platform.</p>
     <a class="btn-primary js-referral" href="https://www.uber.com/signup/drive/deliver/?invite_code=gq8zx1u" target="_blank" rel="noopener">
       Start my application
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -930,30 +812,21 @@
 
 <script>
 (function(){
-  var h=document.getElementById('hours'), m=document.getElementById('market'),
-      g=document.getElementById('mpg'), p=document.getElementById('gas');
+  var h=document.getElementById('hours'), m=document.getElementById('market'), g=document.getElementById('mpg');
   if(!h) return;
   var f=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
   function calc(){
-    var hrs=+h.value, rate=+m.value, mpg=+g.value, gas=+p.value/100;
-    var miles=hrs*20;
-    var gross=hrs*rate;
-    var fuel=(miles/mpg)*gas;
-    var wear=miles*0.21;
-    var pre=gross-fuel-wear;
-    var tax=pre>0?pre*0.15:0;
-    var net=pre-tax;
+    var hrs=+h.value, rate=+m.value, gear=+g.value/100;
+    var gross=hrs*rate, cost=hrs*gear, pre=gross-cost, tax=pre>0?pre*0.15:0, net=pre-tax;
     document.getElementById('vHours').textContent=hrs+' hrs';
-    document.getElementById('vMpg').textContent=mpg+' mpg';
-    document.getElementById('vGas').textContent='$'+(gas).toFixed(2);
+    document.getElementById('vGear').textContent='$'+gear.toFixed(2);
     document.getElementById('vMkt').textContent=m.options[m.selectedIndex].text;
     document.getElementById('gross').textContent=f(gross);
-    document.getElementById('fuel').textContent='–'+f(fuel);
-    document.getElementById('wear').textContent='–'+f(wear);
+    document.getElementById('fuel').textContent='–'+f(cost);
     document.getElementById('tax').textContent='–'+f(tax);
     document.getElementById('net').textContent=f(net>0?net:0);
   }
-  [h,m,g,p].forEach(function(el){el.addEventListener('input',calc);});
+  [h,m,g].forEach(function(el){el.addEventListener('input',calc);});
   calc();
 })();
 </script>
